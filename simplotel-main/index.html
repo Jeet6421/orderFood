@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant - Delicious Food</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header Navigation -->
+    <header>
+      <nav class="navbar">
+        <div class="nav-links" id="navLinks">
+          <a href="#" class="nav-link">Home</a>
+          <a href="#" class="nav-link">Order</a>
+          <a href="#" class="nav-link">Food</a>
+          <a href="#" class="nav-link">Restaurant</a>
+          <a href="#" class="nav-link">Testimonials</a>
+          <a href="#" class="nav-link">Contact Us</a>
+        </div>
+        <div class="menu-toggle" id="menuToggle">☰</div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-text">
+        <h1>LOREM IPSUM</h1>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id
+          est vitae dolor rhoncus tristique. Maecenas metus quam, rhoncus
+          euismod lorem in, sollicitudin viverra eros. Donec dictum luctus quam
+          ut tristique. Curabitur nec faucibus purus. Quisque congue sem nec
+          justo mollis, in tincidunt erat pretium. Sed pulvinar, massa ac porta
+          viverra.
+        </p>
+        <button class="cta-button">Click Me</button>
+      </div>
+      <div class="hero-images">
+        <img src="pexels-robin-stickel-70497.jpg" alt="Burger & Fries" />
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+      <div class="gallery-content">
+        <div class="image-gallery ">
+          <div class="left-column">
+            <img
+              src="pexels-eva-bronzini-6141651.jpg"
+              alt="Restaurant Interior"
+            />
+            <img src="pexels-robin-stickel-70497.jpg" alt="Seafood Dish" />
+          </div>
+          <div class="right-column">
+            <img src="pexels-mister-mister-3434523.jpg" alt="Gourmet Burger" />
+          </div>
+        </div>
+
+        <div class="cta-section">
+          <span class="cta-small-text">LOREM IPSUM</span>
+          <h2 class="cta-heading">LOREM IPSUM SET ADEMIR</h2>
+          <div class="cta-link">
+            <span>Click</span>
+            <img src="icons8-arrow-30.png" alt="Arrow Icon" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JS for menu toggle -->
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
